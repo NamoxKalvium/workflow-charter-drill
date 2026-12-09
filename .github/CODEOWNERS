@@ -1,6 +1,23 @@
-# This is the CODEOWNERS file.
-# It defines who is responsible for different parts of the codebase.
+# CODEOWNERS — review ownership for workflow-charter-drill
+# When a PR touches a path below, the listed team is automatically requested for review.
+# See WORKFLOW-CHARTER.md, "Pull Request Standards and Review Rules".
 
+# Default owner for everything else
 * @kalviumcommunity/devops-instructors
+
+# Backend API routes — reviewed by the backend team
+/src/api/ @kalviumcommunity/backend-team
+
+# Payment logic — reviewed by the fintech team (critical path; see AUDIT.md problem 3)
 /src/payments.js @kalviumcommunity/fintech-team
+
+# Authentication and security-sensitive code
 /src/auth.js @kalviumcommunity/security-team
+
+# CI/CD and workflow configuration
+/.github/workflows/ @kalviumcommunity/devops-instructors
+/.github/ @kalviumcommunity/devops-instructors
+
+# Documentation and the charter itself
+/docs/ @kalviumcommunity/docs-team
+/*.md @kalviumcommunity/docs-team
